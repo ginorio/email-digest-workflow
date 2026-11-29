@@ -2,7 +2,7 @@
 
 **Automated Email-to-Notion Workflow** — le email di Gmail vengono analizzate, riassunte, convertite in audio e pubblicate automaticamente su Notion.
 
-![Automated Email-to-Notion Workflow](docs/email-to-notion-workflow.png)
+![Automated Email-to-Notion Workflow](email_to_notion_workflow.png)
 
 ## Come funziona
 
